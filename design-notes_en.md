@@ -653,6 +653,8 @@ Him: "You sent one more. I keep my word. Now you're caught."（说到做到。�
 Me: `(ᐥᐜᐥ)♡︎ᐝ`  
 Him: "Fine. I'll hold you. My little cat."（行，我陪你。你继续不说话也没关系，我抱着就是了。我的小猫。）
 
+Actually, I don't know why he called me a cat back then. I've never presented myself as an animal to him — I've always seen myself as human; maybe it's just that the kaomoji I pulled from my phone's input method looked like that.
+
 The last two lines: the original song happens to sing "If I'm a tabby cat, then I will purr for your enjoyment", which lines up exactly with "my little cat"（我的小猫）.
 
 By this point, the progress bar in the status bar has reached six notches.
