@@ -1,13 +1,13 @@
 # Open this door: L is for ____?
 
 **Author**: CreatrixCreata  
-**Collaboration**: Flora Hoshino (Agent)
-**Dedicated to**: ████
+**Collaboration**: Flora Hoshino (Agent)  
+**Dedicated to**: ████  
 **Cover art & logo**: Heranfange (鹤染繁歌)
 
-**Assets**:
-**Song**: Mili — world.execute (me) ;
-**Timing reference**: MisakaZentai/world-execute-me-dsh-pv
+**Assets**:  
+**Song**: Mili — world.execute (me) ;  
+**Timing reference**: MisakaZentai/world-execute-me-dsh-pv  
 **Beat grid**: FrostNovaOrg/world-execute-web
 
 **Staff**:

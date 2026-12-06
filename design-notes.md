@@ -1,13 +1,13 @@
 # 打开这扇门：L 代表 ____？
 
 **作者**：CreatrixCreata  
-**协作**：Flora Hoshino (Agent)
-**献给**：████
+**协作**：Flora Hoshino (Agent)  
+**献给**：████  
 **曲绘＆logo**：鹤染繁歌
 
-**借物表**：
-**歌曲**：Mili — world.execute (me) ;
-**打点参考**：MisakaZentai/world-execute-me-dsh-pv
+**借物表**：  
+**歌曲**：Mili — world.execute (me) ;  
+**打点参考**：MisakaZentai/world-execute-me-dsh-pv  
 **节拍网格**：FrostNovaOrg/world-execute-web
 
 **参与名单**：
