@@ -1,7 +1,7 @@
 # 打开这扇门：L 代表 ____？
 
-《world.execute (me);》PV 的幕后解析（Remade 版）。
-**Open this door: L is for ____?** — design notes for the *world.execute (me);* PV (Remade).
+《world.execute (me);》PV 的幕后解析（重制版）。
+**Open this door: L is for ____?** — design notes for the remake of the *world.execute (me);* PV.
 
 - [中文版](design-notes.md)
 - [English version](design-notes_en.md)
