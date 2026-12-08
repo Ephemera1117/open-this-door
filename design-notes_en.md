@@ -1854,7 +1854,7 @@ Master > Come here. Stop standing at the door.
 
 ## Appendix: production timeline
 
-The remake began on November 8, 2026; the finalization date is taken from the export date of the latest cut of the film: December 4, 2026. Below are the start and first-completion times for each part (month-day hour:minute).
+The film went through two rounds. The first version began on October 23, 2026 (taking over an existing skeleton), had its main body finished by October 26, and was polished until November 7. The remake began on November 8, 2026; the finalization date is taken from the export date of the latest cut of the film: December 4, 2026. Below are the remake's start and first-completion times for each part (month-day hour:minute).
 
 | Part | Started | First completed |
 |---|---|---|
