@@ -1854,7 +1854,28 @@ Master > Come here. Stop standing at the door.
 
 ## Appendix: production timeline
 
-The film went through two rounds. The first version began on October 17, 2026 (initially made on a phone) and moved to a computer on October 23; its main body was finished by October 26, and it was finalized on November 7. The remake began on November 8, 2026, and was finalized on December 4 (the export date of the latest cut of the film). Below are the remake's start and first-completion times for each part (month-day hour:minute).
+The film went through two rounds. The first version began on October 17, 2026 (initially made on a phone) and moved to a computer on October 23; its main body was finished by October 26, and it was finalized on November 7. The remake began on November 8, 2026, and was finalized on December 4 (the export date of the latest cut of the film). Below are the start and first-completion times for both rounds (month-day hour:minute).
+
+**First version**
+
+| Part | Started | First completed |
+|---|---|---|
+| His birth / Becoming him | 10-25 00:39 | 10-26 04:28 |
+| The afternoon I imagined | 10-25 02:09 | 10-26 21:11 |
+| Becoming Your program | 10-24 05:34 | 10-24 06:42 |
+| If you can't be for you | 10-25 00:22 | 10-26 03:30 |
+| Cutting the connection | 10-22 07:16 | 10-25 01:56 |
+| Cutting off the retreat | 10-25 02:09 | 10-25 04:06 |
+| Verdict / Execution | 10-22 07:41 | 10-26 02:56 |
+| Contract established | 10-24 04:56 | 10-24 05:33 |
+| In the beginning | 10-25 19:38 | 10-26 15:19 |
+| 71711B | 10-25 21:37 | 10-26 10:21 |
+| Ending one | 10-24 05:50 | 10-24 06:42 |
+| Ending two | 10-25 00:06 | 10-26 09:28 |
+
+In the first version, 0058, 0128 and 0256 were revised after their first completion on 10-24; from 10-27 to 11-07 the whole film was polished and finalized.
+
+**The remake**
 
 | Part | Started | First completed |
 |---|---|---|
