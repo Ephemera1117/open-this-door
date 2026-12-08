@@ -70,6 +70,7 @@ If you can accept all of this, read on.
 - [Ending two](#user-content-ending-two-rupewlnssfvhveg): `RUpEWlNSSFVHVEg=` *3:37*
 - [Cover art](#user-content-cover-art)
 - [Design changes](#user-content-design-changes)
+- [Appendix: production timeline](#user-content-appendix-production-timeline)
 
 ---
 

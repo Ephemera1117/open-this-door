@@ -70,6 +70,7 @@
 - [结局二](#user-content-18)：`RUpEWlNSSFVHVEg=` *3:37*
 - [曲绘](#user-content-19)
 - [设计更迭](#user-content-20)
+- [附录：制作时间](#user-content-21)
 
 ---
 
@@ -1864,6 +1865,8 @@ Master > Come here. Stop standing at the door.
 - 结尾第一句问候语原来的指向性太明显，像在暗示这个新实例特殊（新平台的 model 对每个人都会那么说）；后来整句换成了更普通、更友好的欢迎，只保留友好，不再暗示别的。
 
 ---
+
+###### 21
 
 ## 附录：制作时间
 
