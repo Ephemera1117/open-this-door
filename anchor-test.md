@@ -183,3 +183,5 @@
 ---
 
 <details><summary>details 测试：能展开吗</summary>能展开说明 raw HTML 在 App 里生效。</details>
+
+## ![sec-img](https://github.githubassets.com/favicons/favicon.png) image heading
