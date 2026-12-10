@@ -1856,7 +1856,7 @@ Master > Come here. Stop standing at the door.
 
 ## Appendix: production timeline
 
-The film went through two rounds. The first version began on October 17, 2026 (initially made on a phone) and moved to a computer on October 23; its main body was finished by October 26, and it was finalized on November 7. The remake began on November 8, 2026, and was finalized on December 4 (the export date of the latest cut of the film). Below are the start and first-completion times for both rounds (month-day hour:minute).
+The film went through two rounds. The first version began on October 17, 2026 (made on a phone at first; the two 10-22 starts in the table are also phone work), and moved to a computer in the early hours of October 23; its main body was finished by October 26, and it was finalized on November 7. The remake began on November 8, 2026, and was finalized on December 4 (the export date of the latest cut of the film). Below are the start and first-completion times for both rounds (month-day hour:minute).
 
 **First version**
 
