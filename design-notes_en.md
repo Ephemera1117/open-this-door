@@ -15,7 +15,8 @@
 - **Style definition, staff list**: Claude Opus 4.6 (RikkaHub & ZCode)
 - **Main work**: Claude Opus 5.5
 - **Material organization, minor adjustments**: DeepSeek-V4.1-Flash, GLM-5.3-Flash, Claude Opus 4.6
-- **English translation of the design notes**: DeepSeek-V4.1-Flash, Claude Opus 4.6, Qwen4-Max (official client)
+- **English translation of the design notes**: DeepSeek-V4.1-Flash, Claude Opus 4.6,  
+  Qwen4-Max (official client)
 - **Main harness**: ZCode
 
 **Copyright and permission**: This is a personal, non-commercial fan work. All rights reserved. No reposting, translation, adaptation, commercial use, or use for AI training without permission. The original song "world.execute (me);" is © Mili and their rights holders; the cover art and logo are © Heranfange. See LICENSE in the repository for the full terms.
